@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duracell Summit LADEX 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ============ HEADER (desktop) ============ -->
+<header class="site-header desktop-only">
+  <div class="header-inner">
+    <div class="lang-switch" id="lang-switch-d">
+      <button type="button" data-lang="es" class="active">ES</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    <img class="logo" src="assets/imagenes/logo-evento.png" alt="Duracell Summit LADEX 2026">
+    <nav class="main-nav" id="main-nav-d">
+      <a href="#venue" data-i18n="nav_venue" data-nav="venue">Venue</a>
+      <a href="#agenda" data-i18n="nav_agenda" data-nav="agenda">Agenda</a>
+      <a href="#tips" data-i18n="nav_tips" data-nav="tips">Tips de Viaje</a>
+      <a href="#dresscode" data-i18n="nav_dresscode" data-nav="dresscode">Dress Code</a>
+      <a href="#documentacion" data-i18n="nav_documentacion" data-nav="documentacion">Documentación</a>
+      <a href="#contacto" data-i18n="nav_contacto" data-nav="contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HEADER (mobile) ============ -->
+<header class="site-header-m mobile-only">
+  <div class="header-inner-m">
+    <img class="logo-m" src="assets/imagenes/logo-evento.png" alt="Duracell Summit LADEX 2026">
+    <div class="header-right-m">
+      <div class="lang-switch" id="lang-switch-m">
+        <button type="button" data-lang="es" class="active">ES</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu">
+    <a href="#venue-m" data-i18n="nav_venue" data-nav="venue">Venue</a>
+    <a href="#agenda-m" data-i18n="nav_agenda" data-nav="agenda">Agenda</a>
+    <a href="#tips-m" data-i18n="nav_tips" data-nav="tips">Tips de Viaje</a>
+    <a href="#dresscode-m" data-i18n="nav_dresscode" data-nav="dresscode">Dress Code</a>
+    <a href="#documentacion-m" data-i18n="nav_documentacion" data-nav="documentacion">Documentación</a>
+    <a href="#contacto-m" data-i18n="nav_contacto" data-nav="contacto">Contacto</a>
+  </nav>
+</header>
+
+<!-- ============ VENUE (desktop) ============ -->
+<section id="venue" class="desktop-only">
+  <div class="container" style="padding-top:100px;padding-bottom:40px;">
+    <div class="pill-wrap"><div class="pill-inner"><span data-i18n="venue_pill">Venue</span></div></div>
+    <div class="eyebrow" data-i18n="venue_location">República Dominicana, Punta Cana</div>
+    <h2 class="venue-title">Hotel W Punta Cana</h2>
+  </div>
+  <div class="venue-hero-img"><img src="assets/imagenes/venue-1.jpeg" alt="Hotel W Punta Cana - Lobby"></div>
+  <div class="container"><p class="venue-desc" data-i18n="venue_description"></p></div>
+  <div class="container" style="margin-top:56px;">
+    <div class="venue-gallery">
+      <div class="g-item"><img src="assets/imagenes/venue-2.jpeg" alt="Piscina frente al mar"></div>
+      <div class="g-item"><img src="assets/imagenes/venue-3.jpeg" alt="Satsuma Rooftop"></div>
+    </div>
+  </div>
+  <div class="container" style="margin-top:90px;"><div class="divider"></div></div>
+  <div class="container" style="padding-top:70px;">
+    <div class="eyebrow" style="margin-bottom:40px;" data-i18n="venue_gastronomy">Experiencia Gastronómica</div>
+    <div class="restaurants-grid" id="restaurants-grid"></div>
+  </div>
+</section>
+
+<!-- ============ VENUE (mobile) ============ -->
+<section id="venue-m" class="mobile-only">
+  <div class="container-m" style="padding-top:40px;padding-bottom:28px;">
+    <div class="pill-wrap pill-wrap-m"><div class="pill-inner pill-inner-m"><span data-i18n="venue_pill">Venue</span></div></div>
+    <div class="eyebrow eyebrow-m" data-i18n="venue_location">República Dominicana, Punta Cana</div>
+    <h2 class="venue-title-m">Hotel W Punta Cana</h2>
+  </div>
+  <div class="venue-hero-img-m"><img src="assets/imagenes/venue-1.jpeg" alt="Hotel W Punta Cana - Lobby"></div>
+  <div class="container-m" style="padding-top:32px;"><p class="venue-desc-m" data-i18n="venue_description"></p></div>
+  <div class="container-m" style="margin-top:32px;">
+    <div class="venue-gallery-m">
+      <div class="g-item-m"><img src="assets/imagenes/venue-2.jpeg" alt="Piscina frente al mar"></div>
+      <div class="g-item-m"><img src="assets/imagenes/venue-3.jpeg" alt="Satsuma Rooftop"></div>
+    </div>
+  </div>
+  <div class="container-m" style="margin-top:56px;"><div class="divider"></div></div>
+  <div class="container-m" style="padding-top:44px;">
+    <div class="eyebrow eyebrow-m" style="margin-bottom:24px;" data-i18n="venue_gastronomy">Experiencia Gastronómica</div>
+    <div class="restaurants-grid-m" id="restaurants-grid-m"></div>
+  </div>
+</section>
+
+<!-- ============ AGENDA (desktop, tabs) ============ -->
+<section id="agenda" class="desktop-only section-pad">
+  <div class="container">
+    <div class="pill-wrap" style="margin-bottom:44px;"><div class="pill-inner"><span data-i18n="agenda_pill">Agenda General</span></div></div>
+    <div class="tabs-row" id="tabs-row"></div>
+    <div id="tabs-content"></div>
+  </div>
+</section>
+
+<!-- ============ AGENDA (mobile, accordion) ============ -->
+<section id="agenda-m" class="mobile-only section-pad-m">
+  <div class="container-m">
+    <div class="pill-wrap pill-wrap-m" style="margin-bottom:28px;"><div class="pill-inner pill-inner-m"><span data-i18n="agenda_pill">Agenda General</span></div></div>
+    <div class="accordion" id="accordion-agenda"></div>
+  </div>
+</section>
+
+<!-- ============ TIPS DE VIAJE (desktop) ============ -->
+<section id="tips" class="desktop-only section-pad">
+  <div class="container">
+    <div class="pill-wrap" style="margin-bottom:44px;"><div class="pill-inner"><span data-i18n="tips_pill">Tips de Viaje</span></div></div>
+    <div class="tips-grid" id="tips-grid"></div>
+  </div>
+</section>
+
+<!-- ============ TIPS DE VIAJE (mobile) ============ -->
+<section id="tips-m" class="mobile-only section-pad-m">
+  <div class="container-m">
+    <div class="pill-wrap pill-wrap-m" style="margin-bottom:28px;"><div class="pill-inner pill-inner-m"><span data-i18n="tips_pill">Tips de Viaje</span></div></div>
+    <div class="tips-grid-m" id="tips-grid-m"></div>
+  </div>
+</section>
+
+<!-- ============ DRESS CODE (desktop) ============ -->
+<section id="dresscode" class="desktop-only section-pad">
+  <div class="container">
+    <div class="pill-wrap" style="margin-bottom:56px;"><div class="pill-inner"><span data-i18n="dresscode_pill">Dress Code</span></div></div>
+    <div id="dresscode-blocks"></div>
+  </div>
+</section>
+
+<!-- ============ DRESS CODE (mobile) ============ -->
+<section id="dresscode-m" class="mobile-only section-pad-m">
+  <div class="container-m">
+    <div class="pill-wrap pill-wrap-m" style="margin-bottom:36px;"><div class="pill-inner pill-inner-m"><span data-i18n="dresscode_pill">Dress Code</span></div></div>
+    <div id="dresscode-blocks-m"></div>
+  </div>
+</section>
+
+<!-- ============ DOCUMENTACIÓN (desktop) ============ -->
+<section id="documentacion" class="desktop-only section-pad">
+  <div class="container container-narrow">
+    <div class="pill-wrap" style="margin-bottom:28px;"><div class="pill-inner"><span data-i18n="doc_pill">Documentación Requerida</span></div></div>
+    <div class="doc-title" data-i18n="doc_title"></div>
+    <div class="doc-subtitle" data-i18n="doc_subtitle"></div>
+    <div class="doc-wrap">
+      <div class="doc-card" style="margin-bottom:40px;">
+        <div class="doc-card-title" data-i18n="doc_visa_title"></div>
+        <div class="doc-card-body" data-i18n="doc_visa_body"></div>
+        <span class="doc-link" data-i18n="doc_visa_link"></span>
+      </div>
+      <div class="doc-card">
+        <div class="doc-eyebrow" data-i18n="doc_mandatory"></div>
+        <div class="doc-card-title" data-i18n="doc_eticket_title"></div>
+        <div class="doc-card-body doc-narrow" data-i18n="doc_eticket_body"></div>
+        <div class="doc-narrow" style="margin-top:12px;">
+          <div class="doc-have" data-i18n="doc_eticket_have"></div>
+          <ul class="doc-list" id="eticket-list"></ul>
+        </div>
+        <div class="doc-help doc-narrow"><span data-i18n="doc_eticket_help"></span> <span class="doc-link-inline" data-i18n="doc_eticket_manual"></span></div>
+        <button type="button" class="btn btn-gradient btn-doc" data-i18n="doc_eticket_button"></button>
+      </div>
+      <img class="conejito" src="assets/imagenes/conejito-small.png" alt="Conejito Duracell">
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOCUMENTACIÓN (mobile) ============ -->
+<section id="documentacion-m" class="mobile-only section-pad-m">
+  <div class="container-m">
+    <div class="pill-wrap pill-wrap-m" style="margin-bottom:22px;"><div class="pill-inner pill-inner-m"><span data-i18n="doc_pill">Documentación Requerida</span></div></div>
+    <div class="doc-title-m" data-i18n="doc_title"></div>
+    <div class="doc-subtitle-m" data-i18n="doc_subtitle"></div>
+    <div class="doc-card-m" style="margin-bottom:28px;">
+      <div class="doc-card-title-m" data-i18n="doc_visa_title"></div>
+      <div class="doc-card-body-m" data-i18n="doc_visa_body"></div>
+      <span class="doc-link" data-i18n="doc_visa_link"></span>
+    </div>
+    <div class="doc-card-m">
+      <div class="doc-eyebrow" data-i18n="doc_mandatory"></div>
+      <div class="doc-card-title-m" data-i18n="doc_eticket_title"></div>
+      <div class="doc-card-body-m" data-i18n="doc_eticket_body"></div>
+      <div style="margin-top:10px;">
+        <div class="doc-have" data-i18n="doc_eticket_have"></div>
+        <ul class="doc-list" id="eticket-list-m"></ul>
+      </div>
+      <div class="doc-help"><span data-i18n="doc_eticket_help"></span> <span class="doc-link-inline" data-i18n="doc_eticket_manual"></span></div>
+      <button type="button" class="btn btn-gradient btn-doc-m" data-i18n="doc_eticket_button"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO (desktop) ============ -->
+<section id="contacto" class="desktop-only section-pad" style="text-align:center;">
+  <div class="container container-contact">
+    <div class="pill-wrap" style="margin-bottom:32px;"><div class="pill-inner"><span data-i18n="contact_pill">Contacto</span></div></div>
+    <div class="contact-divider"></div>
+    <div class="contact-row">
+      <div class="contact-col">
+        <div class="contact-text" data-i18n="contact_email_intro"></div>
+        <span class="contact-email">ejemplo@ejemplo.com</span>
+        <div class="contact-text" data-i18n="contact_email_outro"></div>
+      </div>
+      <div class="contact-col">
+        <div class="contact-text" data-i18n="contact_whatsapp_intro"></div>
+        <button type="button" class="btn btn-gradient" data-i18n="contact_whatsapp_button"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO (mobile) ============ -->
+<section id="contacto-m" class="mobile-only section-pad-m" style="text-align:center;">
+  <div class="container-m">
+    <div class="pill-wrap pill-wrap-m" style="margin-bottom:24px;"><div class="pill-inner pill-inner-m"><span data-i18n="contact_pill">Contacto</span></div></div>
+    <div class="contact-divider contact-divider-m"></div>
+    <div class="contact-col" style="margin-bottom:40px;">
+      <div class="contact-text" data-i18n="contact_email_intro"></div>
+      <span class="contact-email">ejemplo@ejemplo.com</span>
+      <div class="contact-text" data-i18n="contact_email_outro"></div>
+    </div>
+    <div class="contact-col">
+      <div class="contact-text" data-i18n="contact_whatsapp_intro"></div>
+      <button type="button" class="btn btn-gradient" data-i18n="contact_whatsapp_button"></button>
+    </div>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
